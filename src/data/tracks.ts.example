@@ -1,0 +1,21 @@
+import type { Track } from "../types";
+
+/**
+ * HOW TO ADD YOUR OWN MUSIC:
+ * 1. Drop your .mp3 files into the 'public/music/' folder.
+ * 2. Drop your cover images into the 'public/covers/' folder.
+ * 3. Add an entry to the TRACKS array below.
+ * 4. The 'audioUrl' and 'coverUrl' should start with '/' followed by the path relative to the public folder.
+ *
+ * Example:
+ * {
+ *   id: "my-song"/"1",
+ *   title: "My Local Song",
+ *   artist: "Me",
+ *   coverUrl: "/covers/my-cover.jpg",
+ *   audioUrl: "/music/my-song.mp3",
+ *   duration: "3:45"
+ * }
+ */
+
+export const TRACKS: Track[] = [];

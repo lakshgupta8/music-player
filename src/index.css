@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-bg-main: #f7f2ed;
+  --color-bg-sidebar: #fbf9f7;
+  --color-accent: #c06c3a;
+  --color-text-primary: #3d3d3d;
+  --color-text-secondary: #8c8c8c;
+  --color-border-warm: #e8e1d9;
+
+  /* Fonts */
+  --font-serif: "Noto Serif", serif;
+  --font-sans: "Inter", sans-serif;
+
+  /* Spacing & Radius */
+  --radius-lg: 24px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+}
+
+@layer base {
+  @import url("https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&display=swap");
+
+  body {
+    @apply font-sans bg-bg-main text-text-primary h-screen overflow-hidden;
+  }
+}
+
+@layer components {
+  .glass-toggle {
+    @apply bg-[#f2e9df] border-none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  .custom-range {
+    @apply appearance-none bg-transparent cursor-pointer w-full;
+  }
+
+  .custom-range::-webkit-slider-runnable-track {
+    @apply h-1.5 rounded-full bg-border-warm;
+  }
+
+  .custom-range::-webkit-slider-thumb {
+    @apply appearance-none w-3 h-3 rounded-full bg-accent mt-[-3px] shadow-sm transition-transform active:scale-125 hover:scale-110;
+  }
+
+  .custom-range.volume-range::-webkit-slider-runnable-track {
+    @apply h-1;
+  }
+
+  .custom-range.volume-range::-webkit-slider-thumb {
+    @apply bg-text-secondary w-2.5 h-2.5 mt-[-3px] opacity-70;
+  }
+}
